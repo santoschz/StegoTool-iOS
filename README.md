@@ -10,13 +10,15 @@
 
 ---
 
-### 🛡️ Why StegoTool-iOS?
+### 🛡️ Why use StegoTool-iOS?
 
-Most steganography tools are web-based, forcing you to upload personal photos to unknown servers. **StegoTool-iOS runs 100% locally on your device.**
+Most steganography tools are web-based, requiring you to upload personal photos to unknown servers. **StegoTool-iOS runs 100% locally on your device.**
 
-* 🔒 **Military-Grade Security:** Messages are encrypted with **AES-256 (CBC/GCM)** before being hidden. Even if the data is extracted, it remains unreadable without your password.
-* 🕵️ **Advanced Stealth (Spread Spectrum):** Bits are not stored linearly. A **Seeded PRNG** (Pseudo-Random Number Generator) uses your password to disperse bits across the image, making forensic detection significantly harder.
-* ✅ **Zero-Knowledge Privacy:** No internet required. Your photos and secrets never leave your phone.
+* 🔒 **Military-Grade Security:** Messages are encrypted with **AES-256** and hidden using **Spread Spectrum Dispersion**. Even if the data is extracted, it is mathematically unreadable without your password.
+* ✅ **Zero-Knowledge Privacy:** No internet required. No data ever leaves your phone.
+* ✅ **Lossless Quality:** Unlike web tools, we use PNG encoding to ensure zero compression artifacts, preserving every bit of your hidden data.
+* ✅ **Native & Mobile:** Optimized specifically for iOS. Unlike Python or Go libraries that require a PC/Server, this runs natively on your iPhone via Scriptable.
+* ✅ **Advanced Engineering:** It employs a custom **Full Duplex Chunked Protocol** to process high-res images within the strictly sandboxed memory limits of the iOS WebView.
 * ✅ **Dynamic Quality:** Choose between **Safe (600px)**, **HD (1000px)**, or **Ultra (1280px)** resolutions to balance capacity and device performance.
 
 ---
@@ -75,6 +77,14 @@ Scriptable limits the amount of data that can be passed between the native app a
 1. **PBKDF2:** Derives a 256-bit key from your password.
 2. **AES-256:** Encrypts the plaintext message.
 3. **LSB Encoding:** Injects the resulting ciphertext into the least significant bits of the Blue channel across random pixel coordinates.
+
+---
+
+## 🕵️ Advanced OPSEC & Wiki
+
+For advanced techniques such as **Metadata Cleaning**, **Chronological Camouflage**, and the **"Crop-Lock" Physical 2FA**, please refer to our security guide:
+
+👉 [**OPSEC.md - Advanced Security Guide**](./OPSEC.md)
 
 ---
 
