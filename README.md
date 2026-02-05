@@ -21,6 +21,15 @@ Most steganography tools are web-based, forcing you to upload personal photos to
 
 ---
 
+### 🛡️ Why use StegoTool-iOS?
+
+Most steganography tools are web-based, requiring you to upload personal photos to unknown servers. **StegoTool-iOS runs 100% locally on your device.**
+
+* ✅ **Zero-Knowledge Privacy:** No internet required. No data ever leaves your phone.
+* ✅ **Lossless Quality:** No compression artifacts (crucial for steganography) if shared as a generic file.
+* ✅ **Native & Mobile:** Unlike Python or Go libraries that require a PC/Server, this runs natively on iOS via Scriptable.
+* ✅ **Advanced Engineering:** It employs a custom *Full Duplex Chunked Protocol* to process high-res images within the strictly sandboxed memory limits of the iPhone.
+
 ## 🚀 Key Features
 
 * **AES-256 Encryption:** Powered by CryptoJS for robust, industry-standard data protection.
